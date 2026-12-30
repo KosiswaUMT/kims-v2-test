@@ -1,2 +1,1 @@
-// URL deployment /exec sahaja, bukan token atau maklumat rahsia.
-window.KIMS_WEBAPP = 'ISI_URL_WEB_APP';
+window.KIMS_WEBAPP = 'https://script.google.com/a/macros/umt.edu.my/s/AKfycbzReOFoc6FFhutmWiSLadu7Y0yDG3ctfOfMYHpEEIjLOndykqbLL5ohQIXFd7QuZ03v/exec';
