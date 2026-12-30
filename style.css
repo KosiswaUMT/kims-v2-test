@@ -1,0 +1,394 @@
+:root{--nav:#102c3c;--ink:#142d3c;--muted:#607582;--teal:#007a73;--bg:#f2f6f8;--line:#dce5e9;--white:#fff;--red:#b43f46;--green:#00836b;--shadow:0 3px 14px #12334409}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Segoe UI',system-ui,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.45}aside{width:252px;background:var(--nav);color:#cbdce3;position:fixed;inset:0 auto 0 0;display:flex;flex-direction:column;padding:25px 16px;overflow:auto}.brand{display:flex;align-items:center;gap:12px;padding:0 9px}.logo{height:44px;width:44px;border-radius:12px;background:#0e9b8c;color:white;font-size:30px;font-weight:800;display:grid;place-items:center;position:relative}.logo span{font-size:14px;position:absolute;right:4px;top:2px}.brand strong{font-size:25px;color:#fff;line-height:1;letter-spacing:.5px}.brand small{display:block;font-size:11px;letter-spacing:1.5px;color:#a3bfc9}.org{font-size:13px;line-height:1.5;margin:23px 9px 12px;color:#a3bfc9}.navgroup{font-size:11px;text-transform:uppercase;letter-spacing:1.1px;font-weight:650;margin:18px 10px 6px;color:#7f9eab}.navitem{display:flex;align-items:center;text-align:left;gap:11px;color:#d6e5ea;background:transparent;border:0;width:100%;border-radius:7px;padding:9px 11px;font-size:14px;margin:2px 0}.navitem:hover{background:#204354}.navitem.active{background:#0b6c69;color:white;font-weight:650}.navitem i{font:20px/1 sans-serif;width:23px;text-align:center}.sidefoot{margin-top:auto;padding:20px 9px 0;border-top:1px solid #31505e;font-size:13px}.sidefoot small{color:#adc1c9}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#51d9a9;margin-right:7px}main{margin-left:252px;min-height:100vh;display:flex;flex-direction:column}header{display:flex;justify-content:space-between;align-items:center;background:white;padding:14px 30px;border-bottom:1px solid var(--line);gap:14px;position:sticky;top:0;z-index:3}.crumb{font-size:14px;color:#627985}.crumb span{margin:0 8px;color:#a6b2b9}.crumb b{color:var(--ink)}.topright{display:flex;align-items:center;gap:14px}.demo{font-size:11px;font-weight:750;letter-spacing:.6px;color:#976a13;background:#fff5d9;border:1px solid #f3dca4;padding:5px 8px;border-radius:5px}.avatar{height:36px;width:36px;background:#e6f3f1;color:var(--teal);border-radius:50%;display:grid;place-items:center;font-weight:700}.role-label{font-size:12px;color:var(--muted);display:flex;gap:7px;align-items:center}.role-label select{font-size:14px;padding:5px 8px;max-width:140px}.iconbtn{display:none}#content{padding:30px;max-width:1600px;width:100%;margin:0 auto;flex:1}footer{margin-top:auto;color:var(--muted);font-size:12px;text-align:center;padding:18px}.heading{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:22px}h1{font-size:30px;font-weight:730;letter-spacing:-.7px;line-height:1.2;margin:0 0 7px}h2{font-size:18px;margin:0 0 14px}h3{font-size:16px;margin:0 0 10px}p{margin:0 0 14px}.muted{color:var(--muted);font-size:14px}.actions{display:flex;gap:9px;flex-wrap:wrap}.btn{color:white;background:var(--teal);border:1px solid var(--teal);border-radius:7px;font-weight:650;padding:9px 14px;font-size:14px;white-space:nowrap}.btn:hover{filter:brightness(.95)}.btn.secondary{background:#fff;color:#264653;border-color:#cbdce1}.btn.danger{background:white;color:var(--red);border-color:#e8b9bc}.btn.small{font-size:13px;padding:5px 9px}.banner{background:#e6f4f3;border:1px solid #c2e2df;border-radius:10px;padding:13px 17px;margin:0 0 22px;display:flex;gap:12px;align-items:center;color:#235e5b;font-size:14px}.banner strong{color:#164d4a}.banner.warning{background:#fff8e7;border-color:#eddbad;color:#805b13}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:20px}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:11px;box-shadow:var(--shadow);padding:20px;min-width:0}.metric{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:14px}.metric .symbol{background:#e7f4f3;border-radius:9px;display:grid;place-items:center;width:35px;height:35px;color:var(--teal);font-size:19px}.val{font-size:26px;letter-spacing:-.8px;font-weight:750;margin:9px 0 3px;white-space:nowrap}.positive{color:var(--green)}.negative{color:var(--red)}.split{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;margin-bottom:19px}.panel{margin-bottom:18px}.split .panel{margin:0}.panelhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}.panelhead h2{margin:0}.tablewrap{overflow:auto;margin:0 -5px}table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}th{font-size:12px;text-transform:uppercase;letter-spacing:.4px;background:#f3f7f8;color:#627984;white-space:nowrap}th,td{padding:12px 10px;border-bottom:1px solid #e6edf0}tbody tr:hover{background:#f8fbfb}td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.status{display:inline-block;padding:3px 8px;border-radius:20px;font-size:12px;font-weight:650;background:#e7f4ed;color:#1c7652;white-space:nowrap}.status.pending{background:#fff3d8;color:#946709}.status.rejected{background:#fce9e9;color:#a6474b}.chart{display:flex;justify-content:space-around;align-items:end;height:195px;border-bottom:1px solid var(--line);padding:6px 0 0;gap:8px}.chartgroup{flex:1;display:flex;justify-content:center;align-items:end;gap:4px;height:100%;position:relative}.bar{width:25%;max-width:32px;border-radius:5px 5px 0 0;background:#0d9283;min-height:2px}.bar.exp{background:#9eb8c5}.labels{display:flex;justify-content:space-around;font-size:12px;color:var(--muted);margin-top:5px}.legend{display:flex;gap:15px;color:var(--muted);font-size:13px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;background:#0d9283;margin-right:6px}.legend i.exp{background:#9eb8c5}.quick{display:flex;flex-direction:column;gap:9px}.quick button{display:flex;text-align:left;gap:12px;align-items:center;background:#f8fafb;border:1px solid var(--line);border-radius:8px;padding:11px;color:var(--ink);font-weight:650}.quick button span{background:#e4f2f1;color:var(--teal);border-radius:8px;padding:6px 11px}.quick small{display:block;font-weight:400;color:var(--muted)}.filters{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin-bottom:16px}.field{display:flex;flex-direction:column;gap:5px;font-size:14px;color:#445c66;font-weight:600}.field input,.field select,.field textarea,select,input,textarea{border:1px solid #cbdadf;border-radius:6px;background:#fff;padding:9px 10px;min-width:0;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:2px solid #7cc5bd;outline-offset:1px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.full{grid-column:1/-1}.error{color:var(--red);font-size:14px;margin:10px 0;white-space:pre-wrap}.formfoot{display:flex;justify-content:flex-end;gap:9px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}dialog{border:1px solid var(--line);border-radius:14px;padding:0;width:min(880px,96vw);max-height:90vh;box-shadow:0 20px 90px #132e4560;color:var(--ink)}dialog::backdrop{background:#0a203d80}#modalbody{padding:23px}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.modalhead h2{margin:0;font-size:22px}.close{border:0;background:none;color:var(--muted);font-size:24px;line-height:1}.jline{display:grid;grid-template-columns:minmax(145px,2fr) 1fr 1fr 30px;gap:8px;margin:6px 0}.jline input,.jline select{width:100%;font-size:14px}.totalrow{font-weight:700;background:#edf5f5}.reporttabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}.reporttabs button{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 12px;color:var(--muted);font-size:14px}.reporttabs button.active{background:#0c7771;color:white;border-color:#0c7771}.empty{padding:26px;text-align:center;color:var(--muted)}#toast{position:fixed;bottom:24px;right:25px;background:#193d48;color:white;padding:12px 18px;border-radius:8px;z-index:10;display:none;box-shadow:var(--shadow)}.printtitle{display:none}.amount{font-variant-numeric:tabular-nums}.sectionlabel{background:#eaf2f4;font-weight:750}.slip{max-width:680px;margin:auto}.slip h2{text-align:center}.slip .subtitle{text-align:center;color:var(--muted);margin-bottom:18px}.slip .net{background:#e6f4f3;padding:15px;border-radius:8px;margin-top:15px;font-weight:700;font-size:22px}.nowrap{white-space:nowrap}@media(max-width:1150px){.cards{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.role-label{font-size:0}}@media(max-width:760px){aside{transform:translateX(-100%);z-index:6;transition:.2s}body.open aside{transform:none;box-shadow:0 0 0 100vmax #102c3c66}main{margin-left:0}header{padding:12px 14px}.iconbtn{display:block;border:0;background:none;font-size:23px}#content{padding:18px 12px}.heading{flex-direction:column}.cards{gap:9px}.card,.panel{padding:14px}.val{font-size:20px}.topright{gap:8px}.demo{display:none}.avatar{display:none}.formgrid{grid-template-columns:1fr}.jline{grid-template-columns:1.3fr 1fr 1fr 25px}.jline select,.jline input{padding:6px 2px}.crumb{flex:1}.role-label select{max-width:114px}}@media print{aside,header,footer,.heading,.actions,.filters,.reporttabs,.banner,.no-print,#toast{display:none!important}main{margin:0}#content{padding:0}body{background:white;color:black}.panel,.card{border:0;box-shadow:none;padding:0}.printtitle{display:block;text-align:center;margin-bottom:20px}body:has(dialog[open]) #shell{display:none}dialog[open]{position:static;width:100%;max-height:none;border:0;box-shadow:none;margin:0}dialog::backdrop{background:white}#modalbody{padding:0}.modalhead,.formfoot{display:none!important}table{font-size:11pt}th,td{padding:8px} .slip{max-width:none}}
+
+/* Document preview and dedicated A4 print surface */
+#printArea{display:none}
+.document-preview{background:#edf2f4;border:1px solid var(--line);border-radius:9px;padding:18px}
+.print-doc{background:white;color:#183342;font-size:14px;line-height:1.45;padding:28px;max-width:780px;margin:0 auto;box-shadow:0 1px 7px #15364715;overflow-wrap:anywhere}
+.doc-header{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:3px solid #087d73;padding-bottom:15px;margin-bottom:22px}
+.doc-brand{display:flex;gap:12px;align-items:center;font-size:11px;line-height:1.4;flex:1}
+.doc-brand strong{font-size:13px;display:block;max-width:380px}
+.doc-mark{background:#0b8177;color:white;width:38px;height:38px;flex-shrink:0;display:grid;place-items:center;border-radius:8px;font-size:24px;font-weight:800}
+.doc-watermark{border:1px solid #a4bec4;color:#456472;padding:4px 7px;border-radius:4px;font-size:10px;font-weight:700;white-space:nowrap}
+.doc-heading{margin-bottom:18px}
+.doc-heading h2{font-size:24px;letter-spacing:.3px;line-height:1.25;margin:0 0 4px}
+.doc-heading p{color:#526b77;font-size:13px}
+.doc-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin:16px 0 20px;padding:0}
+.doc-facts div{border-bottom:1px solid #e1e9ec;padding-bottom:7px;min-width:0}
+.doc-facts dt{font-size:11px;color:#667e89;font-weight:650}
+.doc-facts dd{font-size:14px;font-weight:600;margin:3px 0 0}
+.print-doc .tablewrap{margin:12px 0;overflow:visible}
+.print-doc table{width:100%;font-size:13px;table-layout:auto}
+.print-doc th,.print-doc td{padding:8px 7px;white-space:normal;overflow-wrap:anywhere;vertical-align:top}
+.print-doc th{color:#294954;background:#eaf2f2;font-size:11px}
+.print-doc th:not(:first-child),.print-doc td:not(:first-child){text-align:left}
+.doc-total{display:flex;justify-content:space-between;gap:12px;align-items:center;border-top:2px solid #087d73;background:#eef6f5;padding:11px 12px;margin:18px 0;break-inside:avoid}
+.doc-total strong{font-size:21px;color:#075b55;white-space:nowrap}
+.doc-total span{font-weight:700}
+.doc-footer{font-size:11px;color:#617b86;margin-top:20px;border-top:1px solid #d5e2e6;padding:10px 0 0;break-inside:avoid}
+.doc-signatures{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:46px 0 15px;break-inside:avoid;font-size:12px}
+.signature-line{border-top:1px solid #526b77;padding-top:7px}
+.doc-signatures small{display:block;color:#617b86}
+@media(max-width:600px){.document-preview{padding:4px}.print-doc{padding:12px}.doc-header{gap:6px}.doc-brand{gap:6px}.doc-brand strong{font-size:10px}.doc-watermark{font-size:8px}.doc-heading h2{font-size:19px}.doc-facts{gap:8px}.print-doc th,.print-doc td{padding:5px 3px;font-size:11px}.doc-total strong{font-size:18px}.doc-signatures{gap:8px;font-size:10px}}
+@page{size:A4 portrait;margin:15mm}
+@media print{
+ body.printing-document,#printArea{background:white!important;color:#142d3c}
+ body.printing-document #shell,body.printing-document #modal,body.printing-document #toast{display:none!important}
+ body.printing-document #printArea{display:block!important;width:100%;margin:0;padding:0}
+ body.printing-document .print-doc{max-width:none;margin:0;padding:0;box-shadow:none;font-size:10pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body.printing-document .doc-heading h2{font-size:19pt}
+ body.printing-document .doc-header{break-inside:avoid}
+ body.printing-document .doc-facts{break-inside:avoid}
+ body.printing-document .print-doc table{font-size:10pt}
+ body.printing-document .print-doc thead{display:table-header-group}
+ body.printing-document .print-doc tr{break-inside:avoid}
+ body.printing-document .print-doc th,body.printing-document .print-doc td{padding:6px 5px}
+ body.printing-document .doc-total strong{font-size:16pt}
+ body.printing-document .doc-signatures{margin-top:32px}
+}
+
+/* Corporate document system: shared invoice, receipt, voucher and report layouts. */
+.print-doc{--doc-ink:#153448;--doc-teal:#006c65;--doc-light:#eef6f5;color:var(--doc-ink);padding:34px;line-height:1.5}
+.doc-header{border-bottom:1px solid #b5c9ce;padding-bottom:19px;margin-bottom:22px;align-items:center}
+.doc-brand{gap:13px;font-size:11px;color:#57707b}
+.doc-brand strong{color:var(--doc-ink);font-size:13px;line-height:1.45;max-width:380px;letter-spacing:.15px}
+.doc-mark{width:45px;height:45px;border-radius:9px;background:#006c65;font-size:26px}
+.doc-watermark{border:1px solid #b7c8cd;border-radius:3px;padding:5px 8px;font-size:10px;letter-spacing:.5px;color:#4e6674;background:#f8fafb}
+.doc-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:0 0 24px;padding:2px 0 16px;border-bottom:3px solid var(--doc-teal)}
+.doc-heading h2{font-size:26px;font-weight:800;letter-spacing:.1px;line-height:1.15;margin:0;color:var(--doc-ink)}
+.doc-heading p{font-size:12px;margin:6px 0 0;color:#5c717d}
+.doc-reference{text-align:right;flex:0 1 38%;min-width:0}
+.doc-reference span{display:block;font-size:9px;font-weight:700;color:#607986;letter-spacing:.7px;margin-bottom:4px}
+.doc-reference strong{display:block;font-size:14px;font-weight:750;color:var(--doc-teal);overflow-wrap:anywhere}
+.doc-facts{gap:0;margin:0 0 22px;border:1px solid #d2dfe1;border-radius:5px;overflow:hidden}
+.doc-facts div{border-bottom:1px solid #e0e9eb;padding:11px 13px;min-width:0}
+.doc-facts div:nth-child(odd){border-right:1px solid #e0e9eb}
+.doc-facts div:nth-last-child(-n+2){border-bottom:0}
+.doc-facts dt{color:#5e7580;font-size:11px;font-weight:600}
+.doc-facts dd{font-size:14px;line-height:1.4;font-weight:600;margin-top:3px}
+.print-doc .doc-table{margin:14px 0 18px}
+.print-doc table{border-collapse:collapse;table-layout:auto;font-size:13px}
+.print-doc th{background:#153448;color:white;font-size:11px;letter-spacing:.25px;text-transform:none;font-weight:650;border-bottom:0}
+.print-doc th,.print-doc td{padding:11px 10px}
+.print-doc td{border-bottom:1px solid #dce7e9}
+.print-doc tbody tr:nth-child(even){background:#f3f7f8}
+.print-doc .doc-number{text-align:right!important;font-variant-numeric:tabular-nums;white-space:nowrap}
+.print-doc col.doc-numeric{width:1%}
+.doc-total{border:1px solid #bad7d3;border-left:5px solid #006c65;background:var(--doc-light);padding:14px 16px;margin:18px 0 20px;gap:12px;border-radius:3px}
+.doc-total span{color:#23514f;font-size:14px}
+.doc-total strong{color:#006c65;font-size:25px;font-weight:800;letter-spacing:-.3px;font-variant-numeric:tabular-nums}
+.doc-summary{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 22px;break-inside:avoid}
+.doc-summary>div{border:1px solid #d2dfe1;border-radius:4px;padding:9px 12px}
+.doc-summary span{display:block;font-size:11px;color:#607986;margin-bottom:3px}
+.doc-summary strong{display:block;font-size:15px;font-variant-numeric:tabular-nums}
+.doc-summary>div:last-child{background:#eef6f5}
+.doc-signatures{border:1px solid #d2dfe1;border-radius:4px;gap:0;margin:26px 0 20px;overflow:hidden}
+.doc-signatures>div{min-width:0;padding:43px 12px 12px;border-right:1px solid #d2dfe1}
+.doc-signatures>div:last-child{border-right:0}
+.signature-line{border-top:1px solid #748c95;padding-top:5px}
+.doc-signatures b{display:block;font-size:11px;line-height:1.35;min-height:30px}
+.doc-signatures small{font-size:10px;line-height:1.8;overflow-wrap:anywhere}
+.doc-footer{border-top:1px solid #cddde0;margin-top:24px;padding-top:12px;font-size:10px;line-height:1.5;color:#5e7580}
+.doc-footer-brand{color:#006c65;font-weight:650;margin-top:4px}
+.print-doc h3{font-size:14px;margin:18px 0 7px;break-after:avoid}
+@media(max-width:600px){.print-doc{padding:15px}.doc-brand strong{font-size:10px}.doc-mark{width:33px;height:33px;font-size:21px}.doc-watermark{font-size:8px}.doc-heading h2{font-size:19px}.doc-reference strong{font-size:11px}.doc-reference span{font-size:8px}.doc-facts div{padding:8px}.doc-facts dd{font-size:12px}.print-doc th,.print-doc td{padding:7px 4px;font-size:10px}.doc-total{padding:10px}.doc-total span{font-size:12px}.doc-total strong{font-size:19px}.doc-signatures>div{padding:36px 5px 8px}.doc-signatures b,.doc-signatures small{font-size:9px}}
+@media print{
+ body.printing-document .print-doc{padding:0;line-height:1.4;color:#153448}
+ body.printing-document .doc-heading{margin-bottom:16px;padding-bottom:13px;break-inside:avoid}
+ body.printing-document .doc-header{margin-bottom:18px;padding-bottom:14px}
+ body.printing-document .doc-heading h2{font-size:20pt}
+ body.printing-document .doc-facts{margin-bottom:14px}
+ body.printing-document .doc-facts div{padding:7px 10px}
+ body.printing-document .doc-facts dd{font-size:10pt}
+ body.printing-document .doc-table{margin:12px 0}
+ body.printing-document .print-doc th,body.printing-document .print-doc td{padding:7px 8px}
+ body.printing-document .doc-total{margin:14px 0;padding:11px 14px}
+ body.printing-document .doc-total strong{font-size:18pt}
+ body.printing-document .doc-signatures{margin-top:20px}
+ body.printing-document .doc-signatures>div{padding-top:38px}
+ body.printing-document .doc-footer{margin-top:16px}
+}
+.print-doc .num{text-align:right!important;font-variant-numeric:tabular-nums;white-space:nowrap}
+.print-doc .totalrow td{background:#e8f2f0;color:#153448;font-weight:750;border-top:1px solid #a9c7c3}
+.print-doc .sectionlabel td{background:#dce9e8;color:#153448;font-weight:750}
+.print-doc .banner{margin:10px 0;padding:10px;background:#eef6f5;color:#23514f;border:1px solid #bad7d3}
+
+/* Official KOSISWA artwork on every printable document. */
+.doc-logo{display:block;flex:0 0 auto;width:90px;height:98px;object-fit:contain;object-position:center}
+.doc-header .doc-brand{align-items:center;gap:15px}
+@media(max-width:600px){.doc-logo{width:66px;height:72px}.doc-header .doc-brand{gap:9px}}
+@media print{body.printing-document .doc-logo{width:23mm;height:25mm;object-fit:contain;print-color-adjust:exact;-webkit-print-color-adjust:exact}body.printing-document .doc-header{padding-bottom:12px;margin-bottom:16px}}
+
+/* Dedicated customer-facing finance documents, keeping every ledger view unchanged. */
+.finance-doc{--finance-accent:#163e5a;--finance-pale:#eef4f8;font-size:14px}
+.finance-receipt{--finance-accent:#146b53;--finance-pale:#edf7f2}
+.finance-doc .doc-header{border-bottom:0;margin-bottom:16px;padding-bottom:0}
+.finance-doc .doc-heading{background:var(--finance-accent);color:white;border:0;border-radius:7px;padding:18px 20px;margin-bottom:23px}
+.finance-doc .doc-heading h2,.finance-doc .doc-reference strong{color:white}
+.finance-doc .doc-heading p,.finance-doc .doc-reference span{color:#e3eef3}
+.finance-doc .doc-heading p{letter-spacing:1.1px;font-size:11px;font-weight:600}
+.finance-doc .doc-reference strong{font-size:15px}
+.finance-party{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;align-items:stretch;margin:0 0 19px}
+.finance-party-name{background:var(--finance-pale);border-left:3px solid var(--finance-accent);border-radius:4px;padding:12px 15px;min-width:0}
+.finance-party-name span{display:block;font-size:12px;color:#526b77;margin-bottom:5px}
+.finance-party-name strong{display:block;font-size:18px;line-height:1.35;color:var(--finance-accent)}
+.finance-party .doc-facts{grid-template-columns:1fr;margin:0;border:0}
+.finance-party .doc-facts div{padding:3px 10px 8px;border:0!important}
+.finance-doc .doc-table th{background:var(--finance-accent);padding:11px 9px}
+.finance-doc .doc-table td{padding:12px 9px;font-size:13px}
+.finance-doc .doc-table th:first-child,.finance-doc .doc-table td:first-child{width:7%;text-align:center}
+.finance-total{margin:18px 0 21px;border-radius:6px;overflow:hidden;background:var(--finance-pale);break-inside:avoid}
+.finance-total .doc-total{background:var(--finance-accent);color:#fff;margin:0;border:0;border-radius:0;padding:15px 17px}
+.finance-total .doc-total span,.finance-total .doc-total strong{color:#fff}
+.amount-words{font-size:12px;font-weight:600;color:var(--finance-accent);padding:10px 15px;line-height:1.5}
+.finance-receipt .finance-total .doc-total{flex-direction:column;gap:2px;text-align:center;padding:17px}
+.finance-receipt .finance-total .doc-total strong{font-size:32px}
+.finance-receipt .amount-words{text-align:center}
+.finance-doc .doc-facts{margin-bottom:16px}
+.invoice-balances{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-bottom:20px;padding:13px;border:1px solid #d7e4eb;border-radius:5px}
+.invoice-balances span{display:flex;flex-direction:column;font-size:12px;color:#57717f}
+.invoice-balances b{font-size:16px;color:#153448}
+.invoice-balances .invoice-status{font-size:10px;font-weight:800;padding:6px 8px;border-radius:4px}
+.invoice-status.paid{color:#146b53;background:#e2f2e9}
+.invoice-status.unpaid{color:#875700;background:#fff1d5}
+.receipt-confirm{display:flex;align-items:center;gap:15px;break-inside:avoid}
+.receipt-confirm .doc-signatures{flex:1;min-width:0;margin:10px 0}
+.receipt-stamp{flex:none;border:3px double #146b53;border-radius:4px;color:#146b53;font-size:15px;text-align:center;padding:8px;line-height:1.15;font-weight:800;transform:rotate(-5deg)}
+.receipt-stamp small{font-size:8px;letter-spacing:.4px}
+.finance-doc .doc-footer{margin-top:23px}
+.logo-settings{display:flex;align-items:center;gap:20px}
+.logo-settings img{width:100px;height:105px;object-fit:contain;background:white;border:1px solid var(--line);border-radius:8px;padding:8px}
+.logo-settings>div{min-width:0;flex:1}
+.logo-settings input{max-width:100%}
+@media(max-width:600px){.finance-doc .doc-heading{padding:12px;gap:8px}.finance-doc .doc-heading h2{font-size:17px}.finance-doc .doc-reference strong{font-size:11px}.finance-party{gap:9px}.finance-party-name{padding:9px}.finance-party-name strong{font-size:14px}.finance-doc .doc-table th,.finance-doc .doc-table td{padding:6px 4px;font-size:10px}.finance-doc .doc-total strong{font-size:20px}.finance-receipt .finance-total .doc-total strong{font-size:25px}.receipt-confirm{display:block}.receipt-stamp{width:max-content;margin:16px auto}.logo-settings{align-items:flex-start;gap:10px}.logo-settings img{width:75px;height:78px}}
+@media print{body.printing-document .finance-doc .doc-heading{padding:15px 18px;margin-bottom:18px}body.printing-document .finance-doc .doc-heading h2{font-size:20pt}body.printing-document .finance-doc .doc-total{margin:0;padding:11px 14px}body.printing-document .finance-doc .doc-table td{font-size:10pt}body.printing-document .finance-doc .doc-facts{margin-bottom:12px}body.printing-document .finance-doc .doc-signatures{margin-top:17px}body.printing-document .finance-doc .finance-party .doc-facts{margin:0}body.printing-document .finance-doc .finance-total{margin:14px 0 16px}body.printing-document .finance-doc .receipt-confirm{display:flex}body.printing-document .receipt-stamp{margin:0}body.printing-document .finance-doc .doc-footer{margin-top:14px}}
+
+/* Bank reconciliation: same detailed statement on screen and in print. */
+.bank-detail{font-variant-numeric:tabular-nums}
+.bank-detail-wrap{margin:0 0 18px;overflow-x:auto;border:1px solid #d1dde1;border-radius:6px}
+.bank-detail-table{width:100%;border-collapse:collapse;text-align:left}
+.bank-detail-table th,.bank-detail-table td{padding:9px 13px;border-bottom:1px solid #e0e8eb;vertical-align:top}
+.bank-detail-table th{background:#153448;color:#fff;font-weight:700}
+.bank-detail-table th:last-child,.bank-detail-table td:last-child{text-align:right;white-space:nowrap;width:1%;font-variant-numeric:tabular-nums}
+.bank-detail-table .bank-detail-balance td{font-weight:750;background:#edf5f5}
+.bank-detail-table .bank-detail-category td{font-weight:700;background:#f5f8f9;color:#153448}
+.bank-detail-table .bank-detail-item td:first-child{padding-left:23px;overflow-wrap:anywhere}
+.bank-item-meta{display:block;color:#526976;font-size:11px;line-height:1.35;margin:3px 0 0 19px}
+.bank-detail-table .bank-detail-subtotal td{font-weight:650;border-top:1px solid #bed0d3;color:#365460}
+.bank-detail-table .bank-detail-result td{background:#e3f1ef;color:#075b55;font-weight:800;border-top:2px solid #087d73;border-bottom:0}
+.bank-detail-summary{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0;padding:13px;border:1px solid #b8d3cf;border-radius:6px;background:#f3f8f7;break-inside:avoid}
+.bank-detail-summary>div{min-width:0;display:flex;flex-direction:column;gap:4px}
+.bank-detail-summary span{font-size:12px;color:#526976;font-weight:600}
+.bank-detail-summary strong{font-size:20px;overflow-wrap:anywhere}
+.bank-matched{color:#08705c}
+.bank-unmatched{color:#9b5711}
+.bank-detail-note{font-size:12px;line-height:1.5;color:#526976;margin:8px 0;break-inside:avoid}
+.bank-signatures{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bank-signatures b{min-height:0}
+@media(max-width:600px){.bank-detail-table th,.bank-detail-table td{padding:7px 8px}.bank-detail-table .bank-detail-item td:first-child{padding-left:15px}.bank-detail-summary strong{font-size:16px}}
+@media print{
+ body.printing-document .bank-detail-wrap{overflow:visible;border-radius:0;margin-bottom:9px}
+ body.printing-document .bank-detail-table th,body.printing-document .bank-detail-table td{padding:4px 8px;font-size:10pt;line-height:1.3}
+ body.printing-document .bank-detail-table thead{display:table-header-group}
+ body.printing-document .bank-detail-table tr{break-inside:avoid}
+ body.printing-document .bank-detail-table .bank-detail-category{break-after:avoid}
+ body.printing-document .bank-item-meta{font-size:8pt}
+ body.printing-document .bank-detail-summary{padding:8px;margin:8px 0}
+ body.printing-document .bank-detail-summary strong{font-size:13pt}
+ body.printing-document .bank-detail-note{font-size:9pt}
+}
+.bank-checks{display:flex;flex-wrap:wrap;gap:5px 14px;font-size:11px;color:#526976;padding:9px 0;border-top:1px solid #d1dde1;break-inside:avoid}
+.bank-checks>div{display:flex;flex-wrap:wrap;gap:4px}
+@media print{body.printing-document .bank-checks{font-size:8pt}}
+
+/* Invoice payment instructions and terms; compact, readable A4 block. */
+.invoice-payment{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:0;margin:16px 0 0;border:1px solid #c6d7dc;border-radius:5px;overflow:hidden}
+.invoice-payment>div{min-width:0;padding:12px 14px}
+.invoice-payment-bank{background:#f3f7f8;border-right:1px solid #c6d7dc}
+.invoice-payment h3{font-size:14px;font-weight:750;margin:0 0 8px;color:#153448}
+.invoice-bank-facts{display:grid;gap:7px;margin:0}
+.invoice-bank-facts dt{font-size:11px;color:#526976;margin:0}
+.invoice-bank-facts dd{font-size:12px;line-height:1.35;font-weight:650;margin:1px 0 0;overflow-wrap:anywhere}
+.invoice-payment ol{padding-left:18px;margin:5px 0 0}
+.invoice-payment li,.invoice-credit-term,.invoice-no-balance{font-size:12px;line-height:1.45;overflow-wrap:anywhere;margin:3px 0}
+.invoice-no-balance{color:#146b53;font-weight:700}
+@media(max-width:600px){.invoice-payment{grid-template-columns:1fr}.invoice-payment-bank{border-right:0;border-bottom:1px solid #c6d7dc}}
+@media print{body.printing-document .invoice-payment{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);break-inside:avoid;margin-top:10px}body.printing-document .invoice-payment>div{padding:8px 10px}body.printing-document .invoice-payment-bank{border-right:1px solid #c6d7dc;border-bottom:0}body.printing-document .invoice-payment h3{font-size:10pt}body.printing-document .invoice-bank-facts{gap:4px}body.printing-document .invoice-bank-facts dt{font-size:8pt}body.printing-document .invoice-bank-facts dd,body.printing-document .invoice-payment li,body.printing-document .invoice-credit-term,body.printing-document .invoice-no-balance{font-size:9pt}}
+
+.member-receipt-summary{padding:13px 16px;border:1px solid #bad7d3;border-radius:6px;background:#edf7f5;color:#153448}
+.member-receipt-summary>div{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.member-receipt-summary strong{font-size:22px;color:#075b55;font-variant-numeric:tabular-nums}
+.invoice-bank-warning{font-size:11px;line-height:1.35;color:#805014;border-top:1px solid #d8c8aa;padding-top:7px;margin:9px 0 0}
+@media print{body.printing-document .invoice-bank-warning{font-size:8pt}}
+
+/* Invois A4 satu muka: applied only to the print clone, including its measurement
+   before printing. The invoice markup, fields, payment terms and other documents
+   remain unchanged. The measured zoom affects layout (not just visual transform). */
+#printArea.invoice-measuring{display:block!important;position:fixed;left:-10000px;top:0;width:180mm!important;margin:0;padding:0;visibility:hidden;pointer-events:none}
+body #printArea .print-doc.finance-invoice.invoice-a4{width:178mm;max-width:none;margin:0 auto;padding:0;box-shadow:none;line-height:1.3;font-size:10pt;zoom:var(--invoice-zoom,1);overflow:visible;color:#153448;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body #printArea .invoice-a4 .doc-header{margin:0 0 8px;padding:0;border:0;gap:10px}
+body #printArea .invoice-a4 .doc-logo{width:18mm;height:19mm;object-fit:contain}
+body #printArea .invoice-a4 .doc-brand{gap:10px;font-size:9pt}
+body #printArea .invoice-a4 .doc-brand strong{font-size:10pt;line-height:1.25}
+body #printArea .invoice-a4 .doc-watermark{font-size:8pt;padding:4px 6px}
+body #printArea .invoice-a4 .doc-heading{padding:10px 13px;margin:0 0 9px;gap:10px}
+body #printArea .invoice-a4 .doc-heading h2{font-size:18pt;line-height:1.1}
+body #printArea .invoice-a4 .doc-heading p{font-size:9pt;margin:3px 0 0}
+body #printArea .invoice-a4 .doc-reference strong{font-size:10pt}
+body #printArea .invoice-a4 .doc-reference span{font-size:8pt;margin-bottom:2px}
+body #printArea .invoice-a4 .finance-party{grid-template-columns:1.2fr 1fr;gap:10px;margin:0 0 8px}
+body #printArea .invoice-a4 .finance-party-name{padding:8px 10px}
+body #printArea .invoice-a4 .finance-party-name span{font-size:9pt;margin-bottom:3px}
+body #printArea .invoice-a4 .finance-party-name strong{font-size:12pt;line-height:1.25}
+body #printArea .invoice-a4 .doc-facts{margin:0 0 8px;gap:0}
+body #printArea .invoice-a4 .doc-facts div{padding:5px 8px}
+body #printArea .invoice-a4 .doc-facts dt{font-size:8pt;line-height:1.25}
+body #printArea .invoice-a4 .doc-facts dd{font-size:9pt;line-height:1.25;margin:2px 0 0}
+body #printArea .invoice-a4 .finance-party .doc-facts{margin:0;grid-template-columns:1fr}
+body #printArea .invoice-a4 .finance-party .doc-facts div{padding:2px 6px 4px}
+body #printArea .invoice-a4 .doc-table{margin:7px 0 8px}
+body #printArea .invoice-a4 table{font-size:9pt}
+body #printArea .invoice-a4 .doc-table th,body #printArea .invoice-a4 .doc-table td{padding:5px 6px;font-size:9pt;line-height:1.3}
+body #printArea .invoice-a4 .finance-total{margin:8px 0 9px}
+body #printArea .invoice-a4 .finance-total .doc-total{margin:0;padding:8px 11px}
+body #printArea .invoice-a4 .doc-total span{font-size:10pt}
+body #printArea .invoice-a4 .doc-total strong{font-size:16pt;line-height:1.2}
+body #printArea .invoice-a4 .amount-words{font-size:9pt;line-height:1.3;padding:5px 10px}
+body #printArea .invoice-a4 .invoice-balances{margin:0 0 8px;padding:6px 9px;gap:8px}
+body #printArea .invoice-a4 .invoice-balances span{font-size:8pt}
+body #printArea .invoice-a4 .invoice-balances b{font-size:11pt}
+body #printArea .invoice-a4 .invoice-balances .invoice-status{font-size:8pt;padding:4px 6px}
+body #printArea .invoice-a4 .invoice-payment{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);margin:8px 0 0}
+body #printArea .invoice-a4 .invoice-payment>div{padding:7px 9px}
+body #printArea .invoice-a4 .invoice-payment-bank{border-right:1px solid #c6d7dc;border-bottom:0}
+body #printArea .invoice-a4 .invoice-payment h3{font-size:10pt;line-height:1.25;margin:0 0 4px}
+body #printArea .invoice-a4 .invoice-bank-facts{gap:4px}
+body #printArea .invoice-a4 .invoice-bank-facts dt{font-size:8pt;line-height:1.2}
+body #printArea .invoice-a4 .invoice-bank-facts dd{font-size:9pt;line-height:1.25;margin:1px 0 0}
+body #printArea .invoice-a4 .invoice-payment ol{padding-left:16px;margin:3px 0 0}
+body #printArea .invoice-a4 .invoice-payment li,body #printArea .invoice-a4 .invoice-credit-term,body #printArea .invoice-a4 .invoice-no-balance{font-size:9pt;line-height:1.27;margin:2px 0}
+body #printArea .invoice-a4 .invoice-bank-warning{font-size:8pt;line-height:1.25;margin:5px 0 0;padding-top:4px}
+body #printArea .invoice-a4 .doc-footer{font-size:8pt;line-height:1.25;margin:8px 0 0;padding:6px 0 0}
+body #printArea .invoice-a4 .doc-footer-brand{margin-top:2px}
+@media print{
+ body.printing-document #printArea .invoice-a4{break-inside:avoid;page-break-inside:avoid}
+}
+
+/* Two identical receipt copies with a central cutting guide; A4 portrait,
+   15mm page margins. Applied only to receipt clones in the print area. */
+body #printArea .receipt-a4-sheet{width:178mm;height:260mm;margin:0 auto;display:grid;grid-template-rows:128mm 4mm 128mm;gap:0;box-sizing:border-box;page-break-inside:avoid;break-inside:avoid}
+body #printArea .receipt-copy{min-width:0;min-height:0;display:flex;flex-direction:column;align-items:center;break-inside:avoid;page-break-inside:avoid}
+body #printArea .receipt-copy-label{height:6mm;line-height:5mm;width:100%;font-size:9pt;text-align:right;font-weight:750;letter-spacing:.3px;color:#153448;flex:none}
+body #printArea .receipt-cutline{position:relative;height:4mm;display:flex;align-items:center}
+body #printArea .receipt-cutline::before{content:"";width:100%;border-top:1px dashed #7e929c}
+body #printArea .print-doc.finance-receipt.receipt-a4,body #printArea .print-doc.finance-slip.receipt-a4{width:178mm;max-width:none;margin:0 auto;padding:0;box-shadow:none;font-size:9pt;line-height:1.22;color:#153448;zoom:var(--receipt-zoom,1);overflow:visible;flex:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body #printArea .receipt-a4 .doc-header{gap:8px;margin:0 0 4px;padding:0;border:0}
+body #printArea .receipt-a4 .doc-logo{width:13mm;height:14mm;object-fit:contain}
+body #printArea .receipt-a4 .doc-brand{gap:8px;font-size:8pt;line-height:1.2}
+body #printArea .receipt-a4 .doc-brand strong{font-size:9pt;line-height:1.2}
+body #printArea .receipt-a4 .doc-watermark{font-size:7pt;padding:3px 5px}
+body #printArea .receipt-a4 .doc-heading{padding:6px 9px;margin:0 0 5px;gap:8px;border-radius:4px}
+body #printArea .receipt-a4 .doc-heading h2{font-size:14pt;line-height:1.12}
+body #printArea .receipt-a4 .doc-heading p{font-size:7pt;margin:2px 0 0}
+body #printArea .receipt-a4 .doc-reference strong{font-size:9pt}
+body #printArea .receipt-a4 .doc-reference span{font-size:7pt;margin-bottom:1px}
+body #printArea .receipt-a4 .finance-party{grid-template-columns:1.25fr 1fr;gap:7px;margin:0 0 4px}
+body #printArea .receipt-a4 .finance-party-name{padding:5px 8px}
+body #printArea .receipt-a4 .finance-party-name span{font-size:7.5pt;margin-bottom:2px}
+body #printArea .receipt-a4 .finance-party-name strong{font-size:10pt;line-height:1.2}
+body #printArea .receipt-a4 .doc-facts{grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 4px;gap:0;overflow:visible}
+body #printArea .receipt-a4 .doc-facts div{padding:3px 6px;border-bottom:1px solid #e0e9eb;border-right:1px solid #e0e9eb}
+body #printArea .receipt-a4 .doc-facts div:nth-child(3n){border-right:0}
+body #printArea .receipt-a4 .doc-facts dt{font-size:7pt;line-height:1.15}
+body #printArea .receipt-a4 .doc-facts dd{font-size:8pt;line-height:1.2;margin:1px 0 0}
+body #printArea .receipt-a4 .finance-party .doc-facts{grid-template-columns:1fr 1fr;margin:0;align-content:center}
+body #printArea .receipt-a4 .finance-party .doc-facts div{padding:2px 4px;border:0!important}
+body #printArea .receipt-a4 .finance-total{margin:4px 0}
+body #printArea .receipt-a4 .finance-total .doc-total{flex-direction:row;gap:6px;text-align:left;margin:0;padding:5px 9px}
+body #printArea .receipt-a4 .doc-total span{font-size:8.5pt}
+body #printArea .receipt-a4 .finance-total .doc-total strong{font-size:15pt;line-height:1.1}
+body #printArea .receipt-a4 .amount-words{font-size:8pt;line-height:1.2;padding:3px 9px;text-align:left}
+body #printArea .receipt-a4 .doc-table{margin:4px 0}
+body #printArea .receipt-a4 table{font-size:8pt}
+body #printArea .receipt-a4 .doc-table th,body #printArea .receipt-a4 .doc-table td{padding:3px 5px;font-size:8pt;line-height:1.2}
+body #printArea .receipt-a4 .receipt-confirm{display:flex;gap:8px;align-items:center;margin:0}
+body #printArea .receipt-a4 .doc-signatures{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:3px 0;flex:1;min-width:0}
+body #printArea .receipt-a4 .doc-signatures>div{padding:23px 5px 4px}
+body #printArea .receipt-a4 .signature-line{padding-top:3px}
+body #printArea .receipt-a4 .doc-signatures b{font-size:7pt;min-height:0;line-height:1.15}
+body #printArea .receipt-a4 .doc-signatures small{font-size:7pt;line-height:1.2}
+body #printArea .receipt-a4 .receipt-stamp{font-size:9pt;line-height:1.1;padding:4px;margin:0;transform:none}
+body #printArea .receipt-a4 .receipt-stamp small{font-size:6pt}
+body #printArea .receipt-a4 .doc-footer{font-size:7pt;line-height:1.2;margin:4px 0 0;padding:3px 0 0}
+body #printArea .receipt-a4 .doc-footer-brand{margin-top:1px}
+
+/* Receipt-specific official header, purpose and concise terms.
+   No styles here apply to invoices, vouchers or other documents. */
+.finance-receipt .receipt-header,.finance-slip .receipt-header{align-items:flex-start}
+.finance-receipt .receipt-header-right,.finance-slip .receipt-header-right{display:flex;flex-direction:column;align-items:flex-end;gap:7px;flex:0 0 auto;max-width:35%;min-width:0}
+.finance-receipt .receipt-reference,.finance-slip .receipt-reference{flex:none;max-width:100%;text-align:right;background:#edf7f2;padding:7px 10px;border-radius:4px;border:1px solid #b9d8cb}
+.finance-receipt .receipt-reference span,.finance-slip .receipt-reference span{margin:0 0 3px;color:#526b77}
+.finance-receipt .receipt-reference strong,.finance-slip .receipt-reference strong{font-size:16px;font-weight:800;color:#146b53;overflow-wrap:anywhere}
+.finance-receipt .receipt-purpose{font-size:12px;line-height:1.35;color:#153448;margin:0 0 5px;padding:5px 8px;background:#f3f7f8;border-left:2px solid #146b53;overflow-wrap:anywhere}
+.finance-receipt .receipt-terms{border-top:1px solid #cddde0;margin-top:9px;padding-top:6px;font-size:11px;line-height:1.35;color:#526b77;break-inside:avoid}
+.finance-receipt .receipt-terms strong{display:block;color:#153448;margin-bottom:3px}
+.finance-receipt .receipt-terms div{margin:2px 0;overflow-wrap:anywhere}
+.finance-receipt .receipt-terms+.doc-footer{margin-top:4px;padding-top:2px;border-top:0}
+body #printArea .receipt-copy-label{text-align:left}
+body #printArea .receipt-a4 .receipt-header{align-items:flex-start}
+body #printArea .receipt-a4 .receipt-header-right{gap:3px}
+body #printArea .receipt-a4 .receipt-reference{padding:4px 6px}
+body #printArea .receipt-a4 .receipt-reference span{font-size:7pt;margin-bottom:1px}
+body #printArea .receipt-a4 .receipt-reference strong{font-size:10pt;color:#146b53}
+body #printArea .receipt-a4 .receipt-purpose{font-size:8pt;line-height:1.2;margin:0 0 3px;padding:3px 5px}
+body #printArea .receipt-a4 .receipt-terms{font-size:7pt;line-height:1.2;margin-top:4px;padding-top:3px}
+body #printArea .receipt-a4 .receipt-terms strong{margin-bottom:1px}
+body #printArea .receipt-a4 .receipt-terms div{margin:1px 0}
+body #printArea .receipt-a4 .receipt-terms+.doc-footer{margin-top:2px;padding-top:0;border-top:0}
+
+/* Payslip: same two-copy sheet as the receipt, with compact payroll-only details. */
+.finance-slip{--finance-accent:#146b53}
+.finance-slip .slip-pay-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start}
+.finance-slip .slip-pay-grid .doc-table{margin:0 0 8px;min-width:0}
+.finance-slip .doc-facts dd{overflow-wrap:anywhere}
+.finance-slip .slip-employer-title{font-weight:700;font-size:12px;margin:6px 0 4px}
+.finance-slip .slip-employer-title+.doc-facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+.finance-slip .slip-record-status{font-size:11px;color:#526b77;text-align:right}
+body #printArea .finance-slip.receipt-a4 .slip-pay-grid{gap:7px}
+body #printArea .finance-slip.receipt-a4 .slip-pay-grid .doc-table{margin:4px 0;overflow:visible}
+body #printArea .finance-slip.receipt-a4 .doc-table td:last-child,body #printArea .finance-slip.receipt-a4 .doc-table th:last-child{white-space:nowrap}
+body #printArea .finance-slip.receipt-a4 .doc-total{margin:4px 0;padding:5px 9px;flex-direction:row;gap:6px;text-align:left}
+body #printArea .finance-slip.receipt-a4 .doc-total span{font-size:9pt}
+body #printArea .finance-slip.receipt-a4 .doc-total strong{font-size:15pt;line-height:1.1}
+body #printArea .finance-slip.receipt-a4 .slip-employer-title{font-size:8pt;margin:3px 0 2px}
+body #printArea .finance-slip.receipt-a4 .slip-employer-title+.doc-facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+body #printArea .finance-slip.receipt-a4 .slip-employer-title+.doc-facts div{border:0;border-right:1px solid #e0e9eb}
+body #printArea .finance-slip.receipt-a4 .slip-employer-title+.doc-facts div:last-child{border:0}
+body #printArea .finance-slip.receipt-a4 .slip-record-status{font-size:7pt;line-height:1.2;margin-top:3px}
+@media(max-width:600px){.document-preview .finance-slip .slip-pay-grid{grid-template-columns:1fr}.document-preview .finance-slip .slip-employer-title+.doc-facts{grid-template-columns:1fr 1fr}}
+
+/* Approved direct-supply invoice picker */
+.supply-picker h3{margin:0 0 8px}.supply-options{max-height:240px;overflow:auto;border:1px solid var(--line);border-radius:6px}.supply-option{display:flex;align-items:center;gap:10px;padding:9px 10px;border-bottom:1px solid var(--line);font-size:13px}.supply-option:last-child{border-bottom:0}.supply-option input{flex:none}.supply-option span{flex:1;min-width:0;overflow-wrap:anywhere}.supply-option small{display:block;color:var(--muted);font-size:11px}.supply-option strong{white-space:nowrap;font-variant-numeric:tabular-nums}.supply-options>p{padding:10px;margin:0}
+.pro-item{display:grid;grid-template-columns:1.1fr 1.5fr .55fr .75fr auto;gap:8px;align-items:end;margin:8px 0;padding:10px;border:1px solid #d8e2e6;border-radius:8px}.pro-item label{display:flex;flex-direction:column;font-size:12px;gap:5px}.pro-item input,.pro-item select{width:100%;min-width:0;padding:8px;border:1px solid #bfcdd3;border-radius:5px;background:white}.pro-item .btn{margin-bottom:1px}@media(max-width:700px){.pro-item{grid-template-columns:1fr 1fr}.pro-item label:first-child,.pro-item label:nth-child(2){grid-column:1/-1}}
+.biz-notes{white-space:pre-wrap;overflow-wrap:anywhere}.biz-item{margin-block:8px}#entryform textarea{width:100%;border:1px solid #bccbd0;border-radius:6px;padding:10px;font:inherit;resize:vertical}
+.cc-positive{color:#087e76}.cc-negative{color:#b42318}.cc-split{display:grid;grid-template-columns:2fr 1fr auto;gap:10px;align-items:end;padding:9px;margin:5px 0;border:1px solid #dbe3e7;border-radius:8px}.cc-split label{display:flex;flex-direction:column;gap:5px;font-size:12px}.cc-split input,.cc-split select{min-width:0;width:100%;padding:8px;border:1px solid #bfcdd3;border-radius:5px;background:#fff}@media(max-width:600px){.cc-split{grid-template-columns:1fr 1fr}.cc-split label:first-child{grid-column:1/-1}}
+@media print{.cc-budget-print table{font-size:7.7pt;table-layout:fixed}.cc-budget-print td,.cc-budget-print th{padding:3px!important;overflow-wrap:anywhere;white-space:normal!important}.cc-budget-print th:nth-child(2){width:15%}.cc-budget-print th:last-child{width:12%}}
+
+/* v1.5.1: computer-generated invoices and receipts, no manual signature space. */
+.finance-invoice .computer-print-note,.finance-receipt .computer-print-note{font-size:11px;line-height:1.35;color:#526b77;margin:8px 0 4px;font-weight:600;break-inside:avoid}
+.finance-receipt .receipt-confirm .computer-print-note{flex:1;min-width:0;margin:3px 0}
+body #printArea .invoice-a4 .computer-print-note{font-size:8pt;line-height:1.25;margin:5px 0 2px}
+body #printArea .finance-receipt.receipt-a4 .computer-print-note{font-size:7.5pt;line-height:1.2;margin:3px 0}
+
+#shell[hidden]{display:none!important}.firebase-login{max-width:440px;margin:8vh auto;padding:28px;background:white;border:1px solid #cbd5e1;border-radius:14px;color:#123746}.firebase-login img{width:75px}.firebase-login input{display:block;width:100%;padding:12px;border:1px solid #b5c5cf;border-radius:6px;margin:6px 0 18px}.firebase-login button{width:100%}#login-status{white-space:pre-wrap;color:#a12626}
+
+/* Pusat laporan: preserve original layout; repeat headings and paginate long reports. */
+@media print{.rp-print .tablewrap{overflow:visible!important}.rp-print table{width:100%;font-size:8pt;table-layout:auto}.rp-print th,.rp-print td{white-space:normal!important;overflow-wrap:anywhere;padding:3px!important}.rp-print thead{display:table-header-group}.rp-print tr{break-inside:avoid;page-break-inside:avoid}.rp-print .banner{break-inside:avoid}}
+
+/* v2.2.2 inventory overview: keep the identifier visible during horizontal scroll. */
+.inventory-cost-table .tablewrap{overflow:auto}
+.inventory-cost-table table{min-width:1120px}
+.inventory-cost-table th,.inventory-cost-table td{vertical-align:middle}
+.inventory-cost-table th:first-child,.inventory-cost-table td:first-child{position:sticky;left:0;background:#fff;z-index:1}
+.inventory-cost-table td small{color:var(--muted);font-size:11px}
+.inventory-cost-table td:nth-child(n+3):nth-child(-n+10){white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+#inventory-search{min-width:min(320px,100%)}
